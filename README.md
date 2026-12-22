@@ -8,6 +8,11 @@ I'm transitioning into cybersecurity, with a long-term goal of becoming an AI so
 - Merit America Cybersecurity program (Immersion Phase)
 - freeCodeCamp and TryHackMe for hands-on practice
 
+## Certifications
+
+- Google Foundations of Cybersecurity (Course 1 of the Google Cybersecurity Professional Certificate) — Coursera, November 2026
+- Google Play It Safe: Manage Security Risks (Course 2 of the Google Cybersecurity Professional Certificate) — Coursera, December 2026
+
 ## This repo
 
 Drews-Hub is where I'll keep my study notes, lab write-ups, and projects as I build toward my first IT/security role.
