@@ -17,3 +17,4 @@ Goals
 - Finish the Google Cybersecurity certificate
 - Land an entry-level IT / cybersecurity role
 - Keep building toward AI software engineering
+- Complete the current CompTIA Security+ Exam
