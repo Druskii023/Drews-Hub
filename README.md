@@ -12,6 +12,11 @@ I'm transitioning into cybersecurity, with a long-term goal of becoming an AI so
 
 Drews-Hub is where I'll keep my study notes, lab write-ups, and projects as I build toward my first IT/security role.
 
+## Portfolio
+
+- [Professional Statement](professional-statement.md)
+- [Security Audit and Risk Assessment — Botium Toys](projects/security-audit-botium-toys/README.md) — Google Cybersecurity Course 2 portfolio activity; risk score 8/10
+
 ## Goals
 
 - Finish the Google Cybersecurity certificate
